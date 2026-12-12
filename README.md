@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Anushkatiwary10/dsa-/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Anushkatiwary10/dsa-/tree/master/1091-shortest-path-in-binary-matrix) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Anushkatiwary10/dsa-/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
+| [3693-climbing-stairs-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/3693-climbing-stairs-ii) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Anushkatiwary10/dsa-/tree/master/0070-climbing-stairs) |
+| [3693-climbing-stairs-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/3693-climbing-stairs-ii) |
 ## Memoization
 |  |
 | ------- |
