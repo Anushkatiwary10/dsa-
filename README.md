@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Anushkatiwary10/dsa-/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Anushkatiwary10/dsa-/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/Anushkatiwary10/dsa-/tree/master/1137-n-th-tribonacci-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -100,12 +101,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/Anushkatiwary10/dsa-/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/Anushkatiwary10/dsa-/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/Anushkatiwary10/dsa-/tree/master/0746-min-cost-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/Anushkatiwary10/dsa-/tree/master/1137-n-th-tribonacci-number) |
 | [3693-climbing-stairs-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/3693-climbing-stairs-ii) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Anushkatiwary10/dsa-/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Anushkatiwary10/dsa-/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/Anushkatiwary10/dsa-/tree/master/1137-n-th-tribonacci-number) |
 ## Knapsack Problem
 |  |
 | ------- |
