@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0198-house-robber](https://github.com/Anushkatiwary10/dsa-/tree/master/0198-house-robber) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Anushkatiwary10/dsa-/tree/master/0417-pacific-atlantic-water-flow) |
 | [0695-max-area-of-island](https://github.com/Anushkatiwary10/dsa-/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Anushkatiwary10/dsa-/tree/master/0733-flood-fill) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Anushkatiwary10/dsa-/tree/master/0070-climbing-stairs) |
+| [0198-house-robber](https://github.com/Anushkatiwary10/dsa-/tree/master/0198-house-robber) |
 | [3693-climbing-stairs-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/3693-climbing-stairs-ii) |
 ## Memoization
 |  |
