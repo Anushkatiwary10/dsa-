@@ -5,7 +5,7 @@ class Solution {
         for(int i=1;i<=n;i++){
             dp[i]=Integer.MAX_VALUE;
             for(int j=1;j<=3;j++){
-                if(i-j>=0){
+                if((i-j)>=0){
                     int curr=dp[i-j]+costs[i-1]+j*j;
                     dp[i]=Math.min(dp[i],curr);
                 }
