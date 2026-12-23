@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/Anushkatiwary10/dsa-/tree/master/0417-pacific-atlantic-water-flow) |
 | [0695-max-area-of-island](https://github.com/Anushkatiwary10/dsa-/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Anushkatiwary10/dsa-/tree/master/0733-flood-fill) |
+| [0746-min-cost-climbing-stairs](https://github.com/Anushkatiwary10/dsa-/tree/master/0746-min-cost-climbing-stairs) |
 | [0994-rotting-oranges](https://github.com/Anushkatiwary10/dsa-/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Anushkatiwary10/dsa-/tree/master/1091-shortest-path-in-binary-matrix) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Anushkatiwary10/dsa-/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Anushkatiwary10/dsa-/tree/master/0198-house-robber) |
 | [0416-partition-equal-subset-sum](https://github.com/Anushkatiwary10/dsa-/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/Anushkatiwary10/dsa-/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/Anushkatiwary10/dsa-/tree/master/0746-min-cost-climbing-stairs) |
 | [3693-climbing-stairs-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/3693-climbing-stairs-ii) |
 ## Memoization
 |  |
