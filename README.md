@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0091-decode-ways](https://github.com/Anushkatiwary10/dsa-/tree/master/0091-decode-ways) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Anushkatiwary10/dsa-/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Topological Sort
 |  |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0055-jump-game](https://github.com/Anushkatiwary10/dsa-/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Anushkatiwary10/dsa-/tree/master/0070-climbing-stairs) |
+| [0091-decode-ways](https://github.com/Anushkatiwary10/dsa-/tree/master/0091-decode-ways) |
 | [0198-house-robber](https://github.com/Anushkatiwary10/dsa-/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/0213-house-robber-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/Anushkatiwary10/dsa-/tree/master/0416-partition-equal-subset-sum) |
