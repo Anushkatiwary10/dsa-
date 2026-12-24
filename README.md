@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Anushkatiwary10/dsa-/tree/master/0055-jump-game) |
 | [0198-house-robber](https://github.com/Anushkatiwary10/dsa-/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/Anushkatiwary10/dsa-/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Anushkatiwary10/dsa-/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Anushkatiwary10/dsa-/tree/master/0417-pacific-atlantic-water-flow) |
 | [0695-max-area-of-island](https://github.com/Anushkatiwary10/dsa-/tree/master/0695-max-area-of-island) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/Anushkatiwary10/dsa-/tree/master/0133-clone-graph) |
+| [0322-coin-change](https://github.com/Anushkatiwary10/dsa-/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Anushkatiwary10/dsa-/tree/master/0417-pacific-atlantic-water-flow) |
 | [0684-redundant-connection](https://github.com/Anushkatiwary10/dsa-/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/Anushkatiwary10/dsa-/tree/master/0695-max-area-of-island) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/Anushkatiwary10/dsa-/tree/master/0091-decode-ways) |
 | [0198-house-robber](https://github.com/Anushkatiwary10/dsa-/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/Anushkatiwary10/dsa-/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Anushkatiwary10/dsa-/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/Anushkatiwary10/dsa-/tree/master/0509-fibonacci-number) |
 | [0740-delete-and-earn](https://github.com/Anushkatiwary10/dsa-/tree/master/0740-delete-and-earn) |
@@ -121,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Anushkatiwary10/dsa-/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Anushkatiwary10/dsa-/tree/master/0416-partition-equal-subset-sum) |
 ## 0-1 Knapsack
 |  |
@@ -134,4 +138,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Anushkatiwary10/dsa-/tree/master/0055-jump-game) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Anushkatiwary10/dsa-/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
