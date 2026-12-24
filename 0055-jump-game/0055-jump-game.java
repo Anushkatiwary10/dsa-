@@ -1,27 +1,27 @@
 class Solution {
     public boolean canJump(int[] nums) {
         int n=nums.length;
-        int[] dp=new int[n];
-        Arrays.fill(dp,-1);
+        Boolean[] dp=new Boolean[n];
+        Arrays.fill(dp,null);
         return solve(0,nums,dp);
     }
-    public boolean solve(int i,int[] nums,int[] dp){
+    public boolean solve(int i,int[] nums,Boolean[] dp){
         if(i==nums.length-1){
             return true;
         }
         if(i>=nums.length){
             return false;
         }
-        if(dp[i]!=-1){
-            return dp[i]==1;
+        if(dp[i]!=null){
+            return dp[i];
         }
         for(int j=1;j<=nums[i] && i+j<nums.length;j++){
             if(solve(i+j,nums,dp)){
-                dp[i]=1;
-                return true;
+                dp[i]=true;
+                return dp[i];
             }
         }
-        dp[i]=0;
-        return false;
+        dp[i]=false;
+        return dp[i];
     }
 }
