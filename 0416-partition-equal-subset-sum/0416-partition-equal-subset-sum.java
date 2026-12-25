@@ -9,25 +9,13 @@ class Solution {
             return false;
         }
         int target=sum/2;
-        Boolean[][] dp = new Boolean[n][target + 1];
-        return solve(n-1,nums,target,dp);
-
-    }
-    public boolean solve(int i,int[] nums,int target,Boolean[][] dp){
-        if(target==0){
-            return true;
+        boolean[] dp = new boolean[target + 1];
+        dp[0]=true;
+        for(int num:nums){
+            for(int j=target;j>=num;j--){
+                dp[j]=dp[j]||dp[j-num];
+            }
         }
-        if(i==0){
-            return target==nums[0];
-        }
-        if(dp[i][target]!=null){
-            return dp[i][target];
-        }
-        boolean notPick=solve(i-1,nums,target,dp);
-        boolean pick=false;
-        if(nums[i]<=target){
-            pick=solve(i-1,nums,target-nums[i],dp);
-        }
-        return dp[i][target]=pick||notPick;
+        return dp[target];
     }
 }
