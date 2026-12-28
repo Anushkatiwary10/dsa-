@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0076-minimum-window-substring](https://github.com/Anushkatiwary10/dsa-/tree/master/0076-minimum-window-substring) |
 | [0133-clone-graph](https://github.com/Anushkatiwary10/dsa-/tree/master/0133-clone-graph) |
+| [0424-longest-repeating-character-replacement](https://github.com/Anushkatiwary10/dsa-/tree/master/0424-longest-repeating-character-replacement) |
 | [0740-delete-and-earn](https://github.com/Anushkatiwary10/dsa-/tree/master/0740-delete-and-earn) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Anushkatiwary10/dsa-/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Graph Theory
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0076-minimum-window-substring](https://github.com/Anushkatiwary10/dsa-/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/Anushkatiwary10/dsa-/tree/master/0091-decode-ways) |
+| [0424-longest-repeating-character-replacement](https://github.com/Anushkatiwary10/dsa-/tree/master/0424-longest-repeating-character-replacement) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Anushkatiwary10/dsa-/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Topological Sort
 |  |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Anushkatiwary10/dsa-/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/Anushkatiwary10/dsa-/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/Anushkatiwary10/dsa-/tree/master/0239-sliding-window-maximum) |
+| [0424-longest-repeating-character-replacement](https://github.com/Anushkatiwary10/dsa-/tree/master/0424-longest-repeating-character-replacement) |
 | [1004-max-consecutive-ones-iii](https://github.com/Anushkatiwary10/dsa-/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
 |  |
