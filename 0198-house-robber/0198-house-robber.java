@@ -9,9 +9,7 @@ class Solution {
         if(i<0){
             return 0;
         }
-        if(i==0){
-            return nums[0];
-        }
+        
         if(dp[i]!=-1){
             return dp[i];
         }
