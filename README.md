@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Anushkatiwary10/dsa-/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/Anushkatiwary10/dsa-/tree/master/1004-max-consecutive-ones-iii) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Anushkatiwary10/dsa-/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/Anushkatiwary10/dsa-/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Anushkatiwary10/dsa-/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [3693-climbing-stairs-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/3693-climbing-stairs-ii) |
 ## Depth-First Search
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0740-delete-and-earn](https://github.com/Anushkatiwary10/dsa-/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/Anushkatiwary10/dsa-/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/Anushkatiwary10/dsa-/tree/master/1137-n-th-tribonacci-number) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/Anushkatiwary10/dsa-/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [3693-climbing-stairs-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/3693-climbing-stairs-ii) |
 ## Memoization
 |  |
@@ -205,4 +207,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Anushkatiwary10/dsa-/tree/master/0062-unique-paths) |
+## Sorting
+|  |
+| ------- |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/Anushkatiwary10/dsa-/tree/master/1547-minimum-cost-to-cut-a-stick) |
 <!---LeetCode Topics End-->
