@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Anushkatiwary10/dsa-/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/0213-house-robber-ii) |
 | [0239-sliding-window-maximum](https://github.com/Anushkatiwary10/dsa-/tree/master/0239-sliding-window-maximum) |
+| [0300-longest-increasing-subsequence](https://github.com/Anushkatiwary10/dsa-/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Anushkatiwary10/dsa-/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Anushkatiwary10/dsa-/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Anushkatiwary10/dsa-/tree/master/0417-pacific-atlantic-water-flow) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/Anushkatiwary10/dsa-/tree/master/0091-decode-ways) |
 | [0198-house-robber](https://github.com/Anushkatiwary10/dsa-/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/0213-house-robber-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/Anushkatiwary10/dsa-/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Anushkatiwary10/dsa-/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Anushkatiwary10/dsa-/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/Anushkatiwary10/dsa-/tree/master/0509-fibonacci-number) |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Anushkatiwary10/dsa-/tree/master/0209-minimum-size-subarray-sum) |
+| [0300-longest-increasing-subsequence](https://github.com/Anushkatiwary10/dsa-/tree/master/0300-longest-increasing-subsequence) |
 | [1004-max-consecutive-ones-iii](https://github.com/Anushkatiwary10/dsa-/tree/master/1004-max-consecutive-ones-iii) |
 ## Sliding Window
 |  |
@@ -183,4 +186,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Anushkatiwary10/dsa-/tree/master/0239-sliding-window-maximum) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/Anushkatiwary10/dsa-/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
