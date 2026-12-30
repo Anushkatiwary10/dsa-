@@ -4,6 +4,9 @@ class Solution {
         if(n==1){
             return nums[0];
         }
+        if(n==2){
+            return Math.max(nums[0],nums[1]);
+        }
         int[] dp1=new int[n];
         int[] dp2=new int[n];
         Arrays.fill(dp1,-1);
@@ -13,15 +16,15 @@ class Solution {
         return Math.max(case1,case2);
     }
     public int solve(int start,int i,int[] dp,int[] nums){
-        if(i<start){
-            return 0;
+        int prev2=nums[start];
+        int prev1=Math.max(nums[start],nums[start+1]);
+        for(int ind=start+2;ind<=i;ind++){
+            int pick=nums[ind]+prev2;
+            int skip=prev1;
+            int curr=Math.max(pick,skip);
+            prev2=prev1;
+            prev1=curr;
         }
-        if(dp[i]!=-1){
-            return dp[i];
-        }
-        int pick=nums[i]+solve(start,i-2,dp,nums);
-        int skip=solve(start,i-1,dp,nums);
-        dp[i]=Math.max(pick,skip);
-        return dp[i];
+        return prev1;
     }
 }
