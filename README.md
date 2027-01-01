@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Anushkatiwary10/dsa-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Anushkatiwary10/dsa-/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0169-majority-element](https://github.com/Anushkatiwary10/dsa-/tree/master/0169-majority-element) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Anushkatiwary10/dsa-/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Anushkatiwary10/dsa-/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/Anushkatiwary10/dsa-/tree/master/0209-minimum-size-subarray-sum) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0076-minimum-window-substring](https://github.com/Anushkatiwary10/dsa-/tree/master/0076-minimum-window-substring) |
 | [0133-clone-graph](https://github.com/Anushkatiwary10/dsa-/tree/master/0133-clone-graph) |
+| [0169-majority-element](https://github.com/Anushkatiwary10/dsa-/tree/master/0169-majority-element) |
 | [0424-longest-repeating-character-replacement](https://github.com/Anushkatiwary10/dsa-/tree/master/0424-longest-repeating-character-replacement) |
 | [0740-delete-and-earn](https://github.com/Anushkatiwary10/dsa-/tree/master/0740-delete-and-earn) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Anushkatiwary10/dsa-/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
@@ -210,5 +212,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Anushkatiwary10/dsa-/tree/master/0169-majority-element) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Anushkatiwary10/dsa-/tree/master/1547-minimum-cost-to-cut-a-stick) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Anushkatiwary10/dsa-/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Anushkatiwary10/dsa-/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Anushkatiwary10/dsa-/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
