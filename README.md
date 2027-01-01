@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Anushkatiwary10/dsa-/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/Anushkatiwary10/dsa-/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/0213-house-robber-ii) |
+| [0229-majority-element-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/Anushkatiwary10/dsa-/tree/master/0239-sliding-window-maximum) |
 | [0300-longest-increasing-subsequence](https://github.com/Anushkatiwary10/dsa-/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Anushkatiwary10/dsa-/tree/master/0322-coin-change) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Anushkatiwary10/dsa-/tree/master/0076-minimum-window-substring) |
 | [0133-clone-graph](https://github.com/Anushkatiwary10/dsa-/tree/master/0133-clone-graph) |
 | [0169-majority-element](https://github.com/Anushkatiwary10/dsa-/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/0229-majority-element-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/Anushkatiwary10/dsa-/tree/master/0424-longest-repeating-character-replacement) |
 | [0740-delete-and-earn](https://github.com/Anushkatiwary10/dsa-/tree/master/0740-delete-and-earn) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Anushkatiwary10/dsa-/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Anushkatiwary10/dsa-/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/0229-majority-element-ii) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Anushkatiwary10/dsa-/tree/master/1547-minimum-cost-to-cut-a-stick) |
 ## Divide and Conquer
 |  |
@@ -222,8 +225,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Anushkatiwary10/dsa-/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Anushkatiwary10/dsa-/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
