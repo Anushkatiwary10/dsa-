@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/Anushkatiwary10/dsa-/tree/master/0031-next-permutation) |
 | [0055-jump-game](https://github.com/Anushkatiwary10/dsa-/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Anushkatiwary10/dsa-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -231,4 +232,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Anushkatiwary10/dsa-/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Anushkatiwary10/dsa-/tree/master/0229-majority-element-ii) |
+## Two Pointers
+|  |
+| ------- |
+| [0031-next-permutation](https://github.com/Anushkatiwary10/dsa-/tree/master/0031-next-permutation) |
 <!---LeetCode Topics End-->
